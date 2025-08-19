@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Porsche Service</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* ==== GLOBAL STYLES ==== */
+      body {
+        font-family: Arial, sans-serif;
+        color: #fff;
+        background: #000; /* black background for theme */
+      }
+
+      h2 {
+        font-weight: bold;
+        margin-bottom: 30px;
+        color: #e63946; /* red theme highlight */
+      }
+
+      .section {
+        padding: 80px 0;
+      }
+
+      .text-block h3 {
+        font-weight: bold;
+        margin-bottom: 15px;
+        color: #e63946; /* red heading */
+      }
+
+      .text-block p {
+        color: #ddd; /* softer white text */
+        line-height: 1.6;
+      }
+
+      .img-fluid {
+        border-radius: 12px;
+        box-shadow: 0px 4px 12px rgba(255, 0, 0, 0.4); /* red glow effect */
+      }
+
+      /* ==== SERVICE BOX ==== */
+      .service-box {
+        background: #111; /* dark gray box */
+        padding: 20px;
+        border-radius: 12px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .service-box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0px 6px 20px rgba(230, 57, 70, 0.5); /* red shadow hover */
+      }
+
+      .service-box h5 {
+        font-weight: bold;
+        margin-top: 15px;
+        color: #e63946;
+      }
+
+      .service-box p {
+        font-size: 15px;
+        line-height: 1.6;
+        color: #ccc;
+      }
+
+      /* ==== READ MORE BUTTON ==== */
+      .read-more {
+        color: #e63946;
+        text-decoration: none;
+        font-weight: bold;
+        display: inline-block;
+        margin-top: 8px;
+        transition: color 0.3s ease;
+      }
+      .read-more:hover {
+        color: #fff;
+      }
+
+      /* ==== TOP HEADER ==== */
+      .container-top {
+        text-align: center;
+        padding: 20px 0;
+        background-color: #111;
+        color: #ffffff;
+        font-family: "Courier New", Courier, monospace;
+        font-weight: bold;
+      }
+
+      /* ==== GO BACK BUTTON ==== */
+      #go-back {
+        text-decoration: none;
+        color: #ffffff;
+        background-color: #e63946;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        z-index: 1000;
+        transition: background 0.3s ease;
+      }
+
+      #go-back:hover {
+        background-color: #b22222; /* darker red hover */
+        transform: scale(1.05);
+      }
+
+      /* ==== PROFILE MODAL TOP-RIGHT ==== */
+      .modal-dialog.modal-dialog-top-right {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        margin: 0;
+        max-width: 350px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- === TOP HEADER === -->
+    <div class="container-top">
+      <h1>Porsche Service</h1>
+      <p>We offer a range of services to keep your Porsche in top condition.</p>
+      <img
+        src="./CA86BCD53A1042C9A970E8B8F3DBDFE5_4F8F9C74CA0B488AAFACF4BF6977E0BB_001-hero_21-9_5120x2194_PS24CUSID0001_EU_rgb.avif"
+        alt="Porsche Service Banner"
+        class="img-fluid"
+        style="width: 100%; height: auto"
+      />
+    </div>
+
+    <!-- === GO BACK BUTTON === -->
+    <a href="./landing.html" id="go-back">Go Back</a>
+
+    <!-- === PROFILE BUTTON (TOP RIGHT) === -->
+    <button
+      type="button"
+      class="btn"
+      data-bs-toggle="modal"
+      data-bs-target="#profileModal"
+      style="border: none; background: none; position: fixed; top: 20px; right: 20px; z-index: 1050;"
+    >
+      <img
+        src="./profile.jpg"
+        alt="Profile"
+        style="width: 50px; height: 50px; border-radius: 50%"
+      />
+    </button>
+
+    <!-- === PROFILE MODAL === -->
+    <div
+      class="modal fade"
+      id="profileModal"
+      tabindex="-1"
+      aria-labelledby="profileModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-top-right">
+        <div class="modal-content">
+          <!-- Modal header -->
+          <div class="modal-header">
+            <img
+              src="./profile.jpg"
+              alt="pr"
+              style="width: 250px; height: 250px; border-radius: 50%"
+            />
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+
+          <!-- Modal body -->
+          <div class="modal-body">
+            Salman Rasheed M <br />
+            sallu2004mkt@gmail.com <br />
+            +91 8590050875
+          </div>
+
+          <!-- Modal footer -->
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <a href="./index.html" class="btn btn-danger" id="logout-button">
+              Logout
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- === SECTION 1 === -->
+    <section class="section text-center">
+      <div class="container">
+        <h2>Our Philosophy</h2>
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <img
+              src="https://images-porsche.imgix.net/-/media/D82F686366F94BC8A79DC163C53BC260_E8FCB1D524A44530A7EFA4CCE5D471EF_017-text-media-content_4-3_1440x1080_defaultmobile_PS24GENOX0008_EU?w=598&q=45&dpr=2&auto=format"
+              alt="Our philosophy"
+              class="img-fluid"
+            />
+          </div>
+          <div class="col-md-6 text-start text-block">
+            <h3>Committed to the crest.</h3>
+            <p>
+              The Porsche crest stands for outstanding technical expertise,
+              sports car performance, pride and commitment. For the pride of
+              those who develop and construct Porsche vehicles. For the
+              commitment of our service and maintenance technicians.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- === SECTION 2 === -->
+    <section class="section">
+      <div class="container">
+        <div class="row align-items-center flex-md-row-reverse">
+          <div class="col-md-6">
+            <img
+              src="https://images-porsche.imgix.net/-/media/3728955B57E34233BB55E26136F93B3F_73794205885B49D286C24ADDB926CAAA_017-text-media-content_4-3_1440x1080_defaultmobile_PS24PWSID0003_EU_rgb?w=598&q=45&dpr=2&auto=format"
+              alt="Driving force"
+              class="img-fluid"
+            />
+          </div>
+          <div class="col-md-6 text-start text-block">
+            <h3>The driving force behind our actions.</h3>
+            <p>
+              We can look back on a long history in sports car development. We
+              use highly specialised tools and technology from Porsche. We
+              continuously train our employees in the latest knowledge to ensure
+              we maintain your vehicle in accordance with our standards and your
+              expectations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- === SECTION 3 (SERVICES) === -->
+    <section class="section text-center">
+      <div class="container">
+        <h2>Service Offering</h2>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="service-box">
+              <img
+                src="https://images-porsche.imgix.net/-/media/3A82322CA9D248DB82685FDFC436A6EF_A396954925E14919B53D531C663DBC7A_008-extended-teaser_4-3_3840x2880_VM22_0448?w=387&q=45&dpr=2&auto=format"
+                alt="Service & Maintenance"
+                class="img-fluid"
+              />
+              <h5>Service & Maintenance</h5>
+              <p>
+                From servicing and maintenance to expert repair, we take
+                complete care of your Porsche. And through consultation with
+                your Service Advisor in the Direct Dialogue Bay, we take care of
+                your concerns too.
+              </p>
+              <a href="#" class="read-more">→ Read more</a>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="service-box">
+              <img
+                src="https://images-porsche.imgix.net/-/media/CFDB8EA304414D1BBCC26A53076A6F9F_DA26557451324DFE976AEA45F262449B_008-extended-teaser_4-3_3840x2880_VM24_0982?w=387&q=45&dpr=2&auto=format"
+                alt="Genuine Parts"
+                class="img-fluid"
+              />
+              <h5>Genuine Parts, Tyres & Oil</h5>
+              <p>
+                The perfect collaboration of all components, along with the
+                warranty and vehicle information, ensures a unique and safe
+                driving experience in a high-performance sports car.
+              </p>
+              <a href="#" class="read-more">→ Read more</a>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="service-box">
+              <img
+                src="https://images-porsche.imgix.net/-/media/44A1EB0727F34D2B84F78821292B4C4D_9060D3BC01B341868D51CB21EE10C533_008-extended-teaser_4-3_3840x2880_VM22_5694?w=387&q=45&dpr=2&auto=format"
+                alt="Warranty Info"
+                class="img-fluid"
+              />
+              <h5>Warranty & Vehicle Information</h5>
+              <p>
+                Every new and Approved Porsche comes with a warranty that you
+                can extend to up to 15 years of peace of mind. Porsche
+                Assistance provides worldwide breakdown cover.
+              </p>
+              <a href="#" class="read-more">→ Read more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <div id="custom-footer">
+      <div class="container">
+        <div class="row mb-4 text-center text-md-start">
+          <div class="col-md-4 mb-3">
+            <h5 class="footer-title">Company</h5>
+            <ul class="footer-links">
+              <li><a href="#">Investor Relations</a></li>
+              <li><a href="#">Compliance</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h5 class="footer-title">Explore</h5>
+            <ul class="footer-links">
+              <li><a href="#">Career</a></li>
+              <li><a href="#">Newsroom & Press</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h5 class="footer-title">Partnership</h5>
+            <ul class="footer-links">
+              <li><a href="#">Global Partnership Council</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="text-center">
+          <p class="footer-text mb-2">
+            © Porsche 2025.
+            <a href="#">Legal Notice</a> | <a href="#">Privacy Policy</a> |
+            <a href="#">Cookie Policy</a> | <a href="#">Terms & Conditions</a>
+          </p>
+
+          <p class="footer-disclaimer">
+            Example disclaimer: Product specifications may vary depending on
+            region and configuration.
+          </p>
+
+          <div class="footer-logo mt-3">
+            <h4>PORSCHE</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
+  </body>
+</html>

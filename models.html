@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Models</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        background-color: #000000;
+      }
+      .header {
+        text-align: center;
+        color: #ffffff;
+        padding: 50px 0;
+        font-family: "Courier New", Courier, monospace;
+      }
+      #go-back {
+        margin: -7px;
+        text-decoration: none;
+        color: #ffffff;
+        background-color: #000000;
+        border: 1px solid #ffffff;
+        padding: 10px 20px;
+        border-radius: 5px;
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        z-index: 1000;
+        transition: background 0.3s ease;
+      }
+      #go-back:hover {
+        background-color: #ffffff;
+        color: #000000;
+        transition: background-color 0.3s, color 0.3s;
+        transform: scale(1.05);
+      }
+
+      /* Custom modal positioning */
+      .modal-dialog.modal-dialog-top-right {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        margin: 0;
+        max-width: 350px; /* adjust width */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1>Discover</h1>
+      <p>Your Porsche journey starts now.</p>
+    </div>
+
+    <div>
+      <a href="./landing.html" class="btn btn-primary" id="go-back">Go Back</a>
+    </div>
+
+    <div class="container">
+      <div class="card">
+        <img src="./PCGB20_0406_fine-1.jpeg.webp" alt="Image 1" />
+        <h2>Tycan</h2>
+        <p>Electric sports car: 4 doors, 4/5 seats.</p>
+      </div>
+
+      <div class="card">
+        <img src="./porsche-911-gt3-rs-3840x2160-18809.jpg" alt="Image 2" />
+        <h2>911</h2>
+        <p>Iconic sports car with rear engine: 2 doors, 2+2 seats.</p>
+      </div>
+
+      <div class="card">
+        <img src="./standard.929c8984.dsc04431.jpg" alt="Image 3" />
+        <h2>718</h2>
+        <p>Precise mid-engine sports car: 2 doors, 2 seats.</p>
+      </div>
+
+      <div class="card">
+        <img
+          src="./2021-porsche-panamera-gts-243-edit-1622681872.avif"
+          alt="Image 3"
+        />
+        <h2>Panamera</h2>
+        <p>Precise mid-engine sports car: 2 doors, 2 seats.</p>
+      </div>
+    </div>
+    <div>
+      <img
+        src="./911_Cup_GT3_R_4000x4000_gcp1tx.avif"
+        alt="a"
+        class="img-fluid"
+      />
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <div id="custom-footer">
+      <div class="container">
+        <div class="row mb-4 text-center text-md-start">
+          <div class="col-md-4 mb-3">
+            <h5 class="footer-title">Company</h5>
+            <ul class="footer-links">
+              <li><a href="#">Investor Relations</a></li>
+              <li><a href="#">Compliance</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h5 class="footer-title">Explore</h5>
+            <ul class="footer-links">
+              <li><a href="#">Career</a></li>
+              <li><a href="#">Newsroom & Press</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h5 class="footer-title">Partnership</h5>
+            <ul class="footer-links">
+              <li><a href="#">Global Partnership Council</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="text-center">
+          <p class="footer-text mb-2">
+            © Porsche 2025.
+            <a href="#">Legal Notice</a> | <a href="#">Privacy Policy</a> |
+            <a href="#">Cookie Policy</a> | <a href="#">Terms & Conditions</a>
+          </p>
+
+          <p class="footer-disclaimer">
+            Example disclaimer: Product specifications may vary depending on
+            region and configuration.
+          </p>
+
+          <div class="footer-logo mt-3">
+            <h4>PORSCHE</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ----Modal for Profile---- -->
+    <div>
+      <!-- Profile Button Top-Right -->
+      <button
+        type="button"
+        class="btn"
+        data-bs-toggle="modal"
+        data-bs-target="#profileModal"
+        style="border: none; background: none; position: fixed; top: 20px; right: 20px; z-index: 1050;"
+      >
+        <img
+          src="./profile.jpg"
+          alt="Profile"
+          style="width: 50px; height: 50px; border-radius: 50%"
+        />
+      </button>
+
+      <!-- Profile Modal -->
+      <div
+        class="modal fade"
+        id="profileModal"
+        tabindex="-1"
+        aria-labelledby="profileModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-top-right">
+          <div class="modal-content">
+            <!-- Modal header -->
+            <div class="modal-header">
+              <img
+                src="./profile.jpg"
+                alt="pr"
+                style="width: 250px; height: 250px; border-radius: 50%"
+              />
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+
+            <!-- Modal body -->
+            <div class="modal-body" style="text-align: center;">
+              Salman Rasheed M <br />
+              sallu2004mkt@gmail.com <br />
+              +91 8590050875
+            </div>
+
+            <!-- Modal footer -->
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                Close
+              </button>
+              <a href="./index.html" class="btn btn-danger" id="logout-button">
+                Logout
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <!-- Logo -->
+        <img
+          src="./1755381156915.png"
+          alt="logo"
+          width="40"
+          height="46"
+          class="d-inline-block align-text-top"
+        />
+
+        <!-- Mobile Toggle Button -->
+        <button
+          class="navbar-toggler bg-light"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links + Profile Button -->
+        <div
+          class="collapse navbar-collapse"
+          id="navbarSupportedContent"
+          style="margin-left: 320px"
+        >
+          <!-- Left side menu -->
+          <ul
+            class="navbar-nav mb-2 mb-lg-0"
+            id="nav-text"
+            style="margin-top: -10px"
+          >
+            <li class="nav-item">
+              <a class="nav-link" href="./models.html">MODELS</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./service.html">SERVICES</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">CONTACT</a>
+            </li>
+          </ul>
+
+          <!-- Profile button (right-aligned) -->
+          <button
+            type="button"
+            class="btn"
+            data-bs-toggle="modal"
+            data-bs-target="#profileModal"
+            style="border: none; background: none; margin-left: auto"
+          >
+            <img
+              src="./profile.jpg"
+              alt="Profile"
+              style="width: 50px; height: 50px; border-radius: 50%"
+            />
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= BODY CONTENT ================= -->
+    <div class="body-content">
+      <!-- Background video -->
+      <video
+        src="./Porsche 911 Carrera T -- 30 Second Spec Commercial - Josh Post (1080p, h264).mp4"
+        autoplay
+        loop
+        muted
+        class="w-100"
+      ></video>
+
+      <!-- Header text -->
+      <div class="header text-center text-black">
+        <h1>Discover</h1>
+        <p>Your Porsche journey starts now.</p>
+      </div>
+
+      <!-- Car model cards -->
+      <div class="container">
+        <div class="card">
+          <img src="./PCGB20_0406_fine-1.jpeg.webp" alt="Image 1" />
+          <h2>Tycan</h2>
+          <p>Electric sports car: 4 doors, 4/5 seats.</p>
+        </div>
+
+        <div class="card">
+          <img src="./porsche-911-gt3-rs-3840x2160-18809.jpg" alt="Image 2" />
+          <h2>911</h2>
+          <p>Iconic sports car with rear engine: 2 doors, 2+2 seats.</p>
+        </div>
+
+        <div class="card">
+          <img src="./standard.929c8984.dsc04431.jpg" alt="Image 3" />
+          <h2>718</h2>
+          <p>Precise mid-engine sports car: 2 doors, 2 seats.</p>
+        </div>
+
+        <div class="card">
+          <img
+            src="./2021-porsche-panamera-gts-243-edit-1622681872.avif"
+            alt="Image 4"
+          />
+          <h2>Panamera</h2>
+          <p>Luxury sedan with sports performance: 4 doors, 4 seats.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <div class="footer-section">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-md-4">
+            <h5 class="footer-title">Company</h5>
+            <ul class="footer-links">
+              <li><a href="#">Investor Relations</a></li>
+              <li><a href="#">Compliance</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <h5 class="footer-title">&nbsp;</h5>
+            <ul class="footer-links">
+              <li><a href="#">Career</a></li>
+              <li><a href="#">Newsroom & Press</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <h5 class="footer-title">&nbsp;</h5>
+            <ul class="footer-links">
+              <li><a href="#">Global Partnership Council</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <hr />
+
+        <p class="footer-text">
+          © Porsche 2025.
+          <a href="#">Legal Notice</a> | <a href="#">Privacy Policy</a> |
+          <a href="#">Cookie Policy</a> |
+          <a href="#">Terms & Conditions</a>
+        </p>
+
+        <p class="footer-disclaimer">
+          Example disclaimer: Product specifications may vary depending on
+          region and configuration.
+        </p>
+
+        <div class="footer-logo text-center">
+          <h4>PORSCHE</h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PROFILE MODAL ================= -->
+    <div
+      class="modal fade"
+      id="profileModal"
+      tabindex="-1"
+      aria-labelledby="profileModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <!-- Modal header -->
+          <div class="modal-header">
+            <!-- <h1 class="modal-title fs-5" id="profileModalLabel">Your Profile</h1> -->
+            <img
+              src="./profile.jpg"
+              alt="pr"
+              style="width: 250px; height: 250px; border-radius: 50%"
+            />
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+
+          <!-- Modal body -->
+          <div class="modal-body" style="text-align: center">
+            Salman Rasheed M <br />
+            sallu2004mkt@gmail.com <br />
+            +91 8590050875
+          </div>
+
+          <!-- Modal footer -->
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <a href="./index.html" class="btn btn-danger" id="logout-button">
+              Logout
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= BOOTSTRAP JS ================= -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
