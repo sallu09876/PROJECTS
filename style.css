@@ -231,3 +231,19 @@ a:hover {
   text-decoration: none;
 }
 
+@media (max-width: 500px) {
+  #nav-text {
+    margin-top: 20px;
+    margin-left: -150px;
+  }
+  #pr-button {
+    margin-left: -150px;
+  }
+}
+
+@media (min-width: 1200px) {
+  #nav-text {
+    align-items: flex-start;
+    margin-left: 250px;
+  }
+}
